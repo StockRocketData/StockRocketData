@@ -2,9 +2,9 @@
 
 ![StockRocket Data](https://stock.opencode.fit/og-image.png)
 
-# StockRocket Data
+# StockRocket Data | StockData
 
-**全球市场数据 API ｜ Global Market Data API**
+**StockData 全球市场数据 API ｜ Global Market Data API**
 
 [官网 Website](https://stock.opencode.fit) · [API 文档 Docs](https://stock.opencode.fit/docs) · [服务状态 Status](https://stock.opencode.fit/health) · [Telegram](https://t.me/stockRocketData)
 
@@ -16,7 +16,7 @@
 
 ## 简体中文
 
-StockRocket Data 为开发者、量化研究团队和行情终端提供统一的 REST 与 WebSocket 市场数据接口。通过一套 API Key、字段结构和接入协议，减少多市场数据采集、清洗与字段映射成本。
+StockRocket Data（StockData）为开发者、量化研究团队和行情终端提供统一的 REST 与 WebSocket 市场数据接口。通过一套 API Key、字段结构和接入协议，减少多市场数据采集、清洗与字段映射成本。
 
 | 数据能力 | 覆盖范围 |
 | --- | --- |
@@ -36,13 +36,15 @@ curl --request GET \
 
 接入示例：[Java、Node.js、Python、Go](https://github.com/StockRocketData/stockrocket-api-demos)
 
+StockData 官方入口：[stockdata](https://github.com/StockRocketData/stockdata)
+
 [English](#english)
 
 <a id="english"></a>
 
 ## English
 
-StockRocket Data provides a unified REST and WebSocket market data API for developers, quant research teams and trading terminals. One API key and one consistent schema reduce the cost of collecting, cleaning and mapping data across multiple markets.
+StockRocket Data, also presented as StockData, provides a unified REST and WebSocket market data API for developers, quant research teams and trading terminals. One API key and one consistent schema reduce the cost of collecting, cleaning and mapping data across multiple markets.
 
 | Capability | Coverage |
 | --- | --- |
@@ -61,6 +63,8 @@ curl --request GET \
 ```
 
 Examples: [Java, Node.js, Python and Go](https://github.com/StockRocketData/stockrocket-api-demos)
+
+Official StockData resource: [stockdata](https://github.com/StockRocketData/stockdata)
 
 [简体中文](#zh-cn)
 
